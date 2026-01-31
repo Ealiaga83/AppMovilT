@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Tarea_01.tarea_03Page"
+             Title="Menú principal"
+             BackgroundColor="LightGray">
+
+    <Grid RowDefinitions="Auto,* ,Auto" Padding="20">
+
+       
+        <Label Grid.Row="0"
+               Text="Menú de opciones"
+               FontAttributes="Bold"
+               FontSize="24"
+               TextColor="Black"
+               HorizontalOptions="Center"
+               Margin="0,10,0,20"/>
+
+        
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="25">
+                
+                <Frame BackgroundColor="White" CornerRadius="8" Padding="5">
+                    <VerticalStackLayout Spacing="15">
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="copa.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Premios" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>                      
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame BackgroundColor="White" CornerRadius="8" Padding="5">
+                    <VerticalStackLayout Spacing="15">
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="ingenieria.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Ajustes" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame BackgroundColor="White" CornerRadius="8" Padding="5">
+                    <VerticalStackLayout Spacing="15">
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="sombrero.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Cómo se juega" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="limpieza.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Modo de broma" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="dotnet_bot.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Puzle de bloques" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame BackgroundColor="White" CornerRadius="8" Padding="5">
+                    <VerticalStackLayout Spacing="15">
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="pregunta.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Ayuda" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="admiracion.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Acerca del juego" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="directorio.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Derechos de privacidad" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="15">
+                            <Image Source="politica.png" WidthRequest="30" HeightRequest="40"/>
+                            <Label Text="Preferencias de privacidad" FontSize="16" TextColor="Black"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+       
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*" BackgroundColor="#5E5E5E" Padding="10">
+            <VerticalStackLayout Grid.Column="0" HorizontalOptions="Center" VerticalOptions="Center" Spacing="5">
+                <Image Source="inicio.png" WidthRequest="30" HeightRequest="30"/>
+                <Label Text="Inicio" HorizontalOptions="Center" VerticalOptions="Center" TextColor="White"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Grid.Column="1" HorizontalOptions="Center" VerticalOptions="Center" Spacing="5">
+                <Image Source="calendario.png" WidthRequest="30" HeightRequest="30"/>
+                <Label Text="Desafíos diarios" HorizontalOptions="Center" VerticalOptions="Center" TextColor="White"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Grid.Column="2" HorizontalOptions="Center" VerticalOptions="Center" Spacing="5">
+                <Image Source="perfil.png" WidthRequest="30" HeightRequest="30"/>
+                <Label Text="Yo" HorizontalOptions="Center" VerticalOptions="Center" TextColor="White"/>
+            </VerticalStackLayout>
+        </Grid>
+
+    </Grid>
+</ContentPage>

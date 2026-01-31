@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Tarea_01.tarea_01Page"
+             Title="Tarea #01">
+    <VerticalStackLayout>
+        <Label 
+            Text=" Mi Codigo Postal"
+            TextColor="White"  
+            FontSize="24"
+            VerticalOptions="Center"
+            BackgroundColor="#6F4E37"            
+            WidthRequest="400"
+            Padding="20"
+            
+            HorizontalTextAlignment="Start"/>
+
+        <Frame
+            BorderColor="Gray"
+            BackgroundColor="#FFFDD0"
+            CornerRadius="8"
+            Padding="15"
+            Margin="10,50"
+            
+            HorizontalOptions="FillAndExpand"
+            >
+            <VerticalStackLayout Spacing="10">
+                <Label Text="País" FontAttributes="Bold" />
+                <Entry Placeholder="Ingrese el país" />
+
+                <Label Text="Estado" FontAttributes="Bold" />
+                <Entry Placeholder="Ingrese el estado" />
+
+                <Label Text="Dirección" FontAttributes="Bold" />
+                <Entry Placeholder="Ingrese la dirección" />
+
+                <Button Text="BUSCAR"
+                BackgroundColor="#6F4E37"
+                TextColor="White"
+                CornerRadius="5"
+                HorizontalOptions="FillAndExpand" />
+
+
+            </VerticalStackLayout>
+        </Frame>
+
+        <Frame
+            BorderColor="Black"
+            BackgroundColor="#FFFDD0"
+            CornerRadius="8"
+            Padding="10"
+            Margin="0,30,0,0"
+            HorizontalOptions="Center">            
+
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                <Image Source="ubicacion.png" HeightRequest="24" WidthRequest="24"/>
+                <Label Text="BUSCAR CON MI LOCALIZACIÓN"
+               TextColor="Black"
+               FontSize="18"
+               VerticalOptions="Center"
+               FontAttributes="Bold"/>
+            </HorizontalStackLayout>
+        </Frame>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Tarea_01.tarea_02Page"
+             Title="tarea_02Page"
+             BackgroundColor="Black">
+
+    <VerticalStackLayout Spacing="20" Padding="10">
+        
+        <Grid Padding="20" ColumnSpacing="15" RowSpacing="20">
+
+            
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+           
+            <Frame Grid.Row="0" Grid.Column="0"
+                   BorderColor="Gray"
+                   BackgroundColor="#FFFDD0"
+                   CornerRadius="8"
+                   Padding="15">
+                <VerticalStackLayout>
+                    <Image Source="imagen.png"
+                           HeightRequest="40"
+                           WidthRequest="40"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Fotos y videos grandes"
+                           FontAttributes="Bold"
+                           FontSize="14"
+                           TextColor="Black"/>
+                    <Label Text="12 GB+"
+                           FontSize="12"
+                           TextColor="Gray"/>
+                    <Label Text="Revisar"
+                           TextColor="Blue"
+                           FontSize="13"
+                           HorizontalOptions="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnRevisarFotosTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </VerticalStackLayout>
+            </Frame>
+            
+            <Frame Grid.Row="0" Grid.Column="1"
+                   BorderColor="Gray"
+                   BackgroundColor="#FFFDD0"
+                   CornerRadius="8"
+                   Padding="15">
+                <VerticalStackLayout>
+                    <Image Source="carpeta.png"
+                           HeightRequest="40"
+                           WidthRequest="40"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Archivos grandes de Drive"
+                           FontAttributes="Bold"
+                           FontSize="14"
+                           TextColor="Black"/>
+                    <Label Text="3 GB"
+                           FontSize="12"
+                           TextColor="Gray"/>
+                    <Label Text="Revisar"
+                           TextColor="Blue"
+                           FontSize="13"
+                           HorizontalOptions="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnRevisarDriveTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </VerticalStackLayout>
+            </Frame>
+           
+            <Frame Grid.Row="1" Grid.ColumnSpan="2"
+                   BorderColor="Gray"
+                   BackgroundColor="#FFFDD0"
+                   CornerRadius="8"
+                   Padding="15"
+                   HorizontalOptions="CenterAndExpand">
+                <VerticalStackLayout>
+                    <Image Source="correo.png"
+                           HeightRequest="40"
+                           WidthRequest="40"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Correos en la papelera"
+                           FontAttributes="Bold"
+                           FontSize="14"
+                           TextColor="Black"/>
+                    <Label Text="620 KB"
+                           FontSize="12"
+                           TextColor="Gray"/>
+                    <Label Text="Revisar"
+                           TextColor="Blue"
+                           FontSize="13"
+                           HorizontalOptions="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnRevisarCorreosTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </VerticalStackLayout>
+            </Frame>
+            
+            <Label Grid.Row="2" Grid.ColumnSpan="2"
+                   Text="Liberar espacio por servicio"
+                   FontAttributes="Bold"
+                   FontSize="18"
+                   TextColor="White"
+                   Padding="10"
+                   Margin="0,170,0,0"
+                   HorizontalOptions="Center"/>
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
